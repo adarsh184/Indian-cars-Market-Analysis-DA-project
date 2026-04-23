@@ -58,12 +58,19 @@ Columns: 40+ features
 ## Do Bigger Cars Always Cost More?
 <img width="927" height="636" alt="image" src="https://github.com/user-attachments/assets/da4d9d50-f3a4-44bf-8087-c7c6e54f8ba0" />
 
-More such types of question are asked with their visualisation by using plots.
+# Brand presence : 
+
+<img width="1358" height="723" alt="Screenshot 2026-04-23 140122" src="https://github.com/user-attachments/assets/9e631407-649f-4106-93fe-95627852a28a" />
+
+# Safety in different price range : 
+
+<img width="981" height="597" alt="Screenshot 2026-04-23 140138" src="https://github.com/user-attachments/assets/1b482de3-3a9c-440c-9a7d-69c0c61818ff" />
 
 
-## Hit the code section and enjoy the Analysis
+## Hit the code section and go through the more analysis part out there ..
+
+# Thank you for your time .
 
 ## Dont forget to ⭐ the repository
 
-![StandingOvationGIF](https://github.com/user-attachments/assets/a3567cae-02a4-4512-bb46-62976c0c8f1a)
 
